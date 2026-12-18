@@ -1,0 +1,39 @@
+html {
+    scroll-behavior: smooth;
+    /* Evita que a navbar fixa tape o título da secção ao clicar num link */
+    scroll-padding-top: 72px;
+}
+
+/* Compensa a altura da navbar fixa nos currículos */
+body.cv-page {
+    padding-top: 56px;
+}
+
+/* Fundo azul inspirado no exemplo do enunciado (funciona mesmo sem imagem) */
+.hero-home {
+    min-height: 100vh;
+    background:
+        linear-gradient(135deg, rgba(13, 110, 253, 0.85), rgba(10, 88, 202, 0.90)),
+        url("../img/hero-bg.jpg") center / cover no-repeat;
+}
+
+.profile-photo {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    background-color: #dee2e6;
+    border: 4px solid #ffffff;
+}
+
+.exp-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.exp-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1) !important;
+}
+
+.skill-bar {
+    height: 8px;
+}

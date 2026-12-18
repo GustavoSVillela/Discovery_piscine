@@ -1,0 +1,15 @@
+* {
+    margin: 20px;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: bottom;
+}
+
+#btn {
+    border: none;
+    background-color: inherit;
+}

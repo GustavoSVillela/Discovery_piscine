@@ -1,0 +1,49 @@
+* {
+    margin: 0;
+    padding: 0;
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+}
+
+body {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    background-color: #222;
+    padding: 30px;
+}
+
+h1 {
+    color: white;
+    text-align: center;
+    font-family: ubuntu;
+}
+
+#ft_list {
+    align-items: center;
+    text-align: center;
+}
+
+button {
+    border-radius: 10px;
+    padding: 20px;
+    background-color: #5b5858;
+    border-color: #5b5858;
+    box-shadow: 3px 4px 5px rgba(197, 184, 184, 0.127);
+}
+
+.item {
+  cursor: pointer;
+  padding: 10px 14px;
+  border-radius: 6px;
+  transition: background-color 0.2s;
+}
+
+.item:hover {
+    background-color: #ffe5e5;
+}
